@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.DS_Store
+
+# Vercel & Temp Build Folders
+.vercel/
+*.log
+hts-cache/
+hts-log.txt
+download_assets.py
+extract_credits.py
+print_report.py
+check_css_urls.py
+verify_redesign.py
+credits_report.json
