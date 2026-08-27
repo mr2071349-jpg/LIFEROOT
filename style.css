@@ -1198,14 +1198,11 @@ img {
     letter-spacing: 0.8px;
   }
 
-  .btn-header-phone {
-    padding: 8px 12px;
+  .btn-header-order {
+    display: inline-flex;
+    padding: 8px 14px;
     font-size: 0.82rem;
     gap: 6px;
-  }
-
-  .btn-header-order {
-    display: none;
   }
 
   /* Hero Section Mobile */
